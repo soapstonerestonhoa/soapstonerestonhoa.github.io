@@ -41,6 +41,9 @@ feature_row:
 ## Board Meeting Schedule (FY27)
 
 Please note that dates and times are subject to change. Changes will be announced at least one week prior to the originally scheduled date.
+
+**📝 Draft Electronic Voting Resolution:** The Board will consider a draft resolution on electronic voting at the December 15, 2026 meeting. [Read the draft resolution](/assets/sca-draft-electronic-voting-resolution-dec-2026.pdf).
+
 <table>
 <tr>
 <th>Date</th>
