@@ -20,7 +20,7 @@ Monthly financial reports are posted here for member review.
 | August 2026 | Coming soon |
 | September 2026 | Coming soon |
 | October 2026 | Coming soon |
-| November 2026 | Coming soon |
+| November 2026 | [View PDF](/assets/docs/financial-reports/november-2026-financial-report.pdf) |
 | December 2026 | Coming soon |
 | January 2027 | Coming soon |
 | February 2027 | Coming soon |
