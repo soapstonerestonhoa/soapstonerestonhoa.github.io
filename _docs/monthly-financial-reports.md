@@ -16,10 +16,10 @@ Monthly financial reports are posted here for member review.
 | April 2026 | [View PDF](/assets/docs/financial-reports/april-2026-financial-report.pdf) |
 | May 2026 | [View PDF](/assets/docs/financial-reports/may-2026-financial-report.pdf) |
 | June 2026 | [View PDF](/assets/docs/financial-reports/june-2026-financial-report.pdf) |
-| July 2026 | Coming soon |
-| August 2026 | Coming soon |
-| September 2026 | Coming soon |
-| October 2026 | Coming soon |
+| July 2026 | [View PDF](/assets/docs/financial-reports/july-2026-financial-report.pdf) |
+| August 2026 | [View PDF](/assets/docs/financial-reports/august-2026-financial-report.pdf) |
+| September 2026 | [View PDF](/assets/docs/financial-reports/september-2026-financial-report.pdf) |
+| October 2026 | [View PDF](/assets/docs/financial-reports/october-2026-financial-report.pdf) |
 | November 2026 | [View PDF](/assets/docs/financial-reports/november-2026-financial-report.pdf) |
 | December 2026 | Coming soon |
 | January 2027 | Coming soon |
