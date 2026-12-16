@@ -118,6 +118,7 @@ Link</a></td>
 <td>Monthly</td>
 <td style="text-align:center;">
   <a href="/assets/sca-bod-meeting-agenda-dec-2026.pdf" target="_blank">➡️ View Agenda</a><br>
+  <a href="/assets/sca-meeting-minutes-dec-2026.pdf" target="_blank">📄 View Draft Minutes</a>
 </td>
 </tr>
 
