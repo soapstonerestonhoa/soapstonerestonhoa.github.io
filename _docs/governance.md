@@ -11,10 +11,12 @@ title: "Governance"
 ## Board-Adopted Policies & Procedures  
 - [Inspection Procedure (Effective 4/1/2026)](/governance/bylaws/sca-inspection-procedure-2026.pdf)
 - [Investment Policy (Effective 6/23/2026)](/governance/bylaws/SCA_Investment_Policy_Statement_2026_05_22_FINAL_corrected.pdf)
+- [Membership Meetings and Electronic Voting Procedures (Effective 12/15/2026)](/assets/SCA-electronic-meeting-voting-resolution-2026.pdf)
 
 ## Board Resolutions  
 - [Resolution Adopting Inspection Procedure (2026)](/governance/bylaws/sca-inspection-procedure-resolution-2026.pdf)  
 - [Resolution Adopting Investment Policy (2026)](/assets/Investment-Policy-Adoption-Resolution.pdf)
+- [Resolution Adopting Membership Meetings and Electronic Voting Procedures (2026)](/assets/SCA-electronic-meeting-voting-resolution-2026.pdf)
 
 ## Board of Directors
 
