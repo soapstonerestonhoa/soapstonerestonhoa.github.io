@@ -123,7 +123,11 @@ Link</a></td>
 <tr>
 <td>Saturday, February 20, 2027</td>
 <td>10:00 AM</td>
-<td>TBD</td>
+<td>
+<a href="https://teams.microsoft.com/meet/251661675360974?p=3tLA7o40FJlc2X4KOR" target="_blank">
+Link
+</a>
+</td>
 <td>Annual</td>
 <td style="text-align:center;">TBD</td>
 </tr>
