@@ -8,6 +8,12 @@ Each month, our management company issues a monthly financial report for review 
 
 Monthly financial reports are available on the [Monthly Financial Reports](/handbook/monthly-financial-reports/) page.
 
+## Annual Audit
+
+The most recent independent audit of the Association's financial statements:
+
+- [FY2026 Audit (Year Ended March 31, 2026)](/assets/sca-audit-fy2026.pdf)
+
 ## Budget
 
 Each year at the Annual Meeting, the Board of Directors submits an Annual Budget for approval of the Members (Associate Members cannot vote on this issue). The Budget authorizes the Board of Directors to collect assessments and pay for the maintenance and management of Soapstone Cluster. At the same meeting, the Members (but not Associate Members) approve the quarterly assessment per unit.

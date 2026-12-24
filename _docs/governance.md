@@ -18,6 +18,10 @@ title: "Governance"
 - [Resolution Adopting Investment Policy (2026)](/assets/Investment-Policy-Adoption-Resolution.pdf)
 - [Resolution Adopting Membership Meetings and Electronic Voting Procedures (2026)](/assets/SCA-electronic-meeting-voting-resolution-2026.pdf)
 
+## Proposed Standards & Reports
+- [Proposed Window, Patio Door and Skylight Standards (Under DRB Review, Not Yet in Effect)](/assets/sca-window-patio-skylight-standards-proposed.pdf)
+- [Fairfax County EV Charging Assessment (September 2026)](/assets/sca-ev-charging-assessment-2026.pdf)
+
 ## Board of Directors
 
 The Board of Directors consists of up to six elected directors (minimum of three required by Association Bylaws.) These directors serve as officers of the corporation in the following positions:  President, Vice President, Treasurer, Secretary and Members-at-Large. (If only three positions are filled, those shall be President, Treasurer and Secretary.) Length of terms and election procedures are described in the Bylaws. The Board's responsibilities include but are not limited to:
